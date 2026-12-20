@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>جاهة · Jahah</title>
+<meta name="description" content="جاهة — دعوات رقمية لكل لحظة تستحق الاحتفاء. إرسال، وتأكيد حضور، واستقبال للضيوف، في مكان واحد.">
+
+<!-- ====================================================================
+     SITE ADDRESS — change these five to the real domain before going live.
+     Crawlers and WhatsApp/X previews need absolute URLs here; a relative
+     path works everywhere else on the page but not in canonical, og:url or
+     og:image. Replace https://jahah.example/ with the live address,
+     trailing slash included, in:
+       link rel=canonical, og:url, og:image, twitter:image
+       and the three "url" / "logo" fields in the JSON-LD block below.
+     ==================================================================== -->
+<link rel="canonical" href="https://jahah.example/">
+<meta name="theme-color" content="#1A634E">
+<meta name="robots" content="index,follow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="جاهة Jahah">
+<meta property="og:locale" content="ar_SA">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:url" content="https://jahah.example/">
+<meta property="og:title" content="جاهة · دعوات رقمية لكل لحظة تستحق الاحتفاء">
+<meta property="og:description" content="صمّم دعوتك، أرسلها عبر واتساب، تابع تأكيد الحضور، واستقبل ضيوفك برمز QR — كل ذلك في تطبيق واحد.">
+<meta property="og:image" content="https://jahah.example/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="جاهة — دعوات رقمية لكل لحظة تستحق الاحتفاء">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="جاهة · دعوات رقمية لكل لحظة تستحق الاحتفاء">
+<meta name="twitter:description" content="صمّم دعوتك، أرسلها عبر واتساب، تابع تأكيد الحضور، واستقبل ضيوفك برمز QR.">
+<meta name="twitter:image" content="https://jahah.example/og-image.jpg">
+<link rel="icon" type="image/png" sizes="48x48" href="favicon.png">
+<link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Jahah","alternateName":"جاهة","url":"https://jahah.example/","logo":"https://jahah.example/img/logo-mark.png"},{"@type":"WebSite","name":"جاهة Jahah","url":"https://jahah.example/","inLanguage":["ar","en"]},{"@type":"MobileApplication","name":"Jahah · جاهة","operatingSystem":"iOS, Android","applicationCategory":"LifestyleApplication","description":"Digital invitations with WhatsApp sending, RSVP tracking and QR check-in.","offers":{"@type":"AggregateOffer","priceCurrency":"SAR","lowPrice":"200","highPrice":"1200"}}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=Aref+Ruqaa:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="landing.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M4 20l1.2-3.8A8 8 0 1 1 8 19z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a4.6 4.6 0 0 1-2.7-2.7l.8-1-1-2z"/></symbol>
+  <symbol id="bars" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h10"/></symbol>
+  <symbol id="ck" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="scan" viewBox="0 0 24 24"><path d="M4 8V5.5A1.5 1.5 0 0 1 5.5 4H8M16 4h2.5A1.5 1.5 0 0 1 20 5.5V8M20 16v2.5a1.5 1.5 0 0 1-1.5 1.5H16M8 20H5.5A1.5 1.5 0 0 1 4 18.5V16M4 12h16"/></symbol>
+  <symbol id="users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.6-3.6 3.2-5.5 6.5-5.5s5.9 1.9 6.5 5.5M15.5 4.8a3.5 3.5 0 0 1 0 6.4M18 14.8c2 .7 3.2 2.4 3.5 5.2"/></symbol>
+  <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></symbol>
+  <symbol id="img" viewBox="0 0 24 24"><rect x="3.5" y="4.5" width="17" height="15" rx="3"/><circle cx="9" cy="10" r="1.8"/><path d="M20.5 15.5l-4.5-4.5-9 8.5"/></symbol>
+  <symbol id="lay" viewBox="0 0 24 24"><rect x="4" y="3.5" width="16" height="17" rx="2.5"/><path d="M4 9h16M9.5 9v11.5"/></symbol>
+  <symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="2.5"/><path d="M3.5 7l8.5 6 8.5-6"/></symbol>
+  <symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8zM18.5 15l.8 2.2 2.2.8-2.2.8-.8 2.2-.8-2.2-2.2-.8 2.2-.8z"/></symbol>
+  <symbol id="pen" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></symbol>
+  <symbol id="chev" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+  <symbol id="txt" viewBox="0 0 24 24"><path d="M5 6V4.5h14V6M12 4.5v15M9 19.5h6"/></symbol>
+  <symbol id="pal" viewBox="0 0 24 24"><path d="M12 3.5a8.5 8.5 0 1 0 0 17c1.2 0 1.8-.8 1.8-1.7 0-1.3-1.2-1.6-1.2-2.8 0-1 .8-1.6 1.8-1.6h2.1a4 4 0 0 0 4-4c0-3.8-3.8-6.9-8.5-6.9z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7.5" r="1"/><circle cx="14.5" cy="7.5" r="1"/></symbol>
+  <symbol id="flw" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.4"/><path d="M12 9.6C10 5 14 5 12 9.6M14.4 12c4.6-2 4.6 2 0 0M12 14.4c2 4.6-2 4.6 0 0M9.6 12c-4.6 2-4.6-2 0 0"/></symbol>
+  <symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.5-3.2 8.2-7.5 9.5-4.3-1.3-7.5-5-7.5-9.5V6z"/><path d="M8.8 12l2.2 2.2 4.2-4.2"/></symbol>
+  <symbol id="apple" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.8 1.2 1.8 2.6 3.1 2.6 1.3-.1 1.7-.8 3.3-.8 1.5 0 1.9.8 3.3.8 1.4 0 2.2-1.3 3-2.5 1-1.4 1.4-2.8 1.4-2.9-.1 0-2.4-.9-2.4-4.1zM13.9 4.9c.7-.9 1.2-2 1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.2.1 2.3-.6 3.1-1.5z"/></symbol>
+  <symbol id="gplay" viewBox="0 0 24 24"><path d="M4 2.5l10.4 9.5L4 21.5c-.4-.2-.6-.6-.6-1.1V3.6c0-.5.2-.9.6-1.1zM15.6 13.1l2.5 2.3-11.6 6.6 9.1-8.9zM15.6 10.9L6.5 2l11.6 6.6-2.5 2.3zM19.5 9.4l2.4 1.4c.8.5.8 1.8 0 2.3l-2.4 1.4-2.8-2.5 2.8-2.6z"/></symbol>
+</svg>
+
+<div class="nav">
+  <nav class="in">
+    <a class="logo" href="#top" aria-label="جاهة JAHAH"><img width="300" height="147" src="img/logo.png" alt="جاهة JAHAH" fetchpriority="high"></a>
+    <ul id="links">
+      <li><a href="#how" data-en="How it works">كيف تعمل</a></li>
+      <li><a href="#features" data-en="Features">المميزات</a></li>
+      <li><a href="#designs" data-en="Designs">التصاميم</a></li>
+      <li><a href="#pricing" data-en="Pricing">الباقات</a></li>
+      <li><a href="#corporate" data-en="Corporate">الشركات</a></li>
+    </ul>
+    <div class="act">
+      <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+      <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="القائمة"><svg class="i"><use href="#bars"/></svg></button>
+      <a class="btn pri" href="#download" data-en="Get the app">حمّل التطبيق</a>
+    </div>
+  </nav>
+</div>
+
+<header class="hero" id="top">
+  <div class="wrap">
+    <div class="copy">
+      <span class="pill"><b data-en="New">جديد</b><span data-en="Digital invitations made in Saudi Arabia">دعوات رقمية صُنعت للمملكة</span></span>
+      <h1><span data-en="Digital invitations">دعوات رقمية</span><span data-en="for every moment worth celebrating">لكل لحظة تستحق الاحتفاء</span></h1>
+      <p class="lead" data-en="Design your invitation, send it on WhatsApp, track every RSVP and welcome guests with a QR code — all in one app.">صمّم دعوتك، أرسلها عبر واتساب، تابع تأكيد الحضور، واستقبل ضيوفك برمز QR — كل ذلك في تطبيق واحد.</p>
+      <div class="ctas">
+        <a class="store" href="#download" data-store="ios"><svg><use href="#apple"/></svg><span><small data-en="Download on the">حمّله من</small><b>App Store</b></span></a>
+        <a class="store lt" href="#download" data-store="android"><svg><use href="#gplay"/></svg><span><small data-en="Get it on">احصل عليه من</small><b>Google Play</b></span></a>
+      </div>
+      <div class="trust">
+        <span><svg class="i"><use href="#wa"/></svg><span data-en="Verified WhatsApp">واتساب موثق</span></span>
+        <span><svg class="i"><use href="#scan"/></svg><span data-en="QR check-in">دخول بالـ QR</span></span>
+        <span><svg class="i"><use href="#shield"/></svg><span data-en="Apple Pay &amp; cards">Apple Pay والبطاقات</span></span>
+      </div>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="chip c1"><span class="ci"><svg class="i"><use href="#wa"/></svg></span><span><span data-en="250 invitations sent">أُرسلت 250 دعوة</span><small data-en="via WhatsApp">عبر واتساب</small></span></div>
+      <div class="chip c2"><span class="ci"><svg class="i"><use href="#ck"/></svg></span><span><span data-en="Faisal confirmed">أكّد فيصل حضوره</span><small data-en="just now">الآن</small></span></div>
+      <div class="chip c3"><span class="ci"><svg class="i"><use href="#scan"/></svg></span><span><span data-en="Guest checked in">تم دخول الضيف</span><small>#JH-8842</small></span></div>
+      <div class="phone"><div class="screen">
+        <div class="bar"><span data-en="Wedding invitation">تصميم دعوة زفاف</span><svg class="i" style="width:18px;height:18px"><use href="#img"/></svg></div>
+        <div class="inv">
+          <small>بسم الله الرحمن الرحيم</small>
+          <div class="t">دعوة زفاف</div>
+          <div class="n">فيصل<i>و</i>نورة</div>
+          <div class="d">الخميس ١٤ رجب · ٨:٠٠ م · الرياض</div>
+        </div>
+        <div class="tools">
+          <span><svg class="i"><use href="#txt"/></svg><span data-en="Text">النص</span></span>
+          <span><svg class="i"><use href="#pal"/></svg><span data-en="Colours">الألوان</span></span>
+          <span><svg class="i"><use href="#flw"/></svg><span data-en="Motifs">الزخارف</span></span>
+          <span><svg class="i"><use href="#img"/></svg><span data-en="Background">الخلفية</span></span>
+        </div>
+      </div></div>
+    </div>
+  </div>
+</header>
+
+<section class="band" id="occasions">
+  <div class="wrap">
+    <div class="sh">
+      <div>
+        <h2 data-en="A design for every occasion">تصميم لكل مناسبة</h2>
+        <p class="lead" data-en="Weddings, milka and henna nights, graduations, newborns, Ramadan, Eid and company events.">زواج وملكة وحنة، تخرج ومواليد، رمضان وعيد، وفعاليات الشركات.</p>
+      </div>
+      <div class="arrows"><button type="button" id="prev" aria-label="Previous"><svg class="i"><use href="#chev"/></svg></button><button type="button" id="next" aria-label="Next"><svg class="i" style="scale:-1 1"><use href="#chev"/></svg></button></div>
+    </div>
+    <div class="rail" id="rail"></div>
+  </div>
+</section>
+
+<section class="how band" id="how">
+  <div class="wrap">
+    <div class="center">
+      <h2 data-en="Ready in minutes">جاهزة خلال دقائق</h2>
+      <p class="lead" data-en="Three steps in the app, then your invitation reaches every guest.">ثلاث خطوات في التطبيق، ثم تصل دعوتك إلى كل ضيوفك.</p>
+    </div>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band" id="features">
+  <div class="wrap">
+    <h2 data-en="From the invitation to the last guest">من الدعوة حتى آخر ضيف</h2>
+    <p class="lead" data-en="Sending, RSVPs and guest check-in, all in one place.">إرسال، وتأكيد حضور، واستقبال للضيوف، في مكان واحد.</p>
+    <div class="bento">
+      <div class="tile t-ed">
+        <div class="pic"><img decoding="async" width="960" height="1200" src="img/hero-saudi-invitation-editor.jpg" alt="محرر تصميم الدعوة في تطبيق جاهة" loading="lazy"></div>
+        <div class="tx">
+          <h3 data-en="Make it yours">صمّمها على ذوقك</h3>
+          <p data-en="Change the text, colours, motifs and background of any design. Names appear in a matching honorific style on the final card.">غيّر النص والألوان والزخارف والصورة الخلفية في أي تصميم، وتظهر الأسماء بصياغة تشريفية متناسقة في الكرت النهائي.</p>
+        </div>
+      </div>
+      <div class="tile t-rs">
+        <div class="ico"><svg class="i"><use href="#users"/></svg></div>
+        <h3 data-en="Know who’s coming">اعرف من سيحضر</h3>
+        <p data-en="Every guest gets their own named invitation and link. Replies arrive live.">كل ضيف يصله رابط خاص باسمه، والردود تصلك لحظة بلحظة.</p>
+        <div class="rsvp">
+          <span class="k" data-en="Confirmed">الحضور المؤكد</span>
+          <div class="v">88 <small data-en="of 250">من 250</small></div>
+          <div class="rbar"><i style="width:35.2%;background:var(--ok)"></i><i style="width:24.8%;background:var(--wait)"></i><i style="width:4%;background:var(--no)"></i><i style="flex:1;background:#E8EEEB"></i></div>
+          <div class="leg"><em><i style="background:var(--ok)"></i><span data-en="Yes 88">مؤكد 88</span></em><em><i style="background:var(--wait)"></i><span data-en="Pending 62">دون رد 62</span></em><em><i style="background:var(--no)"></i><span data-en="Declined 10">اعتذار 10</span></em><em><i style="background:#C9D2CE"></i><span data-en="Not opened 90">لم تُفتح 90</span></em></div>
+        </div>
+      </div>
+      <div class="tile t-qr">
+        <div class="qrw">
+          <div>
+            <div class="ico"><svg class="i"><use href="#scan"/></svg></div>
+            <h3 data-en="QR check-in at the door">دخول بالـ QR عند الباب</h3>
+            <p data-en="Each confirmed guest gets an entry ticket. Scan it at the door and see who has arrived.">يحصل كل ضيف مؤكد على تذكرة دخول، تُمسح عند الباب وتعرف من وصل.</p>
+          </div>
+          <div class="pass">
+            <div class="top"><img decoding="async" width="300" height="147" src="img/logo.png" alt=""><span data-en="Entry ticket">تذكرة دخول</span></div>
+            <svg viewBox="0 0 21 21" id="qr" shape-rendering="crispEdges"></svg>
+            <b dir="ltr">#JH-8842</b>
+            <span data-en="3 guests · Men’s hall">3 أشخاص · قاعة الرجال</span>
+          </div>
+        </div>
+      </div>
+      <div class="tile t-sm"><div class="ico"><svg class="i"><use href="#wa"/></svg></div><h3 data-en="Official WhatsApp">واتساب الرسمي الموثق</h3><p data-en="Invitations go out automatically from a verified account, with SMS reminders before the day.">إرسال آلي من حساب موثق، مع رسائل نصية تذكيرية قبل الموعد.</p></div>
+      <div class="tile t-sm"><div class="ico"><svg class="i"><use href="#lay"/></svg></div><h3 data-en="An event page">صفحة للمناسبة</h3><p data-en="One shareable link with the date, schedule and location.">رابط واحد قابل للمشاركة فيه التاريخ والمواعيد والموقع.</p></div>
+      <div class="tile t-sm"><div class="ico"><svg class="i"><use href="#mic"/></svg></div><h3 data-en="Voice and photos">صوت وصور</h3><p data-en="Send a voice message with the invitation and collect photos in a 10 GB album.">أرسل تسجيلًا صوتيًا مع الدعوة، واجمع صور المناسبة في ألبوم بمساحة 10GB.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="designs band" id="designs">
+  <div class="wrap">
+    <h2 data-en="Designer collections">مجموعات المصممين</h2>
+    <p class="lead" data-en="Original artwork with a local touch — florals, heritage, night skies and gold.">تصاميم أصلية بلمسات محلية — زهور، وتراث، وسماء ليلية، وذهب.</p>
+    <div class="coll" id="coll"></div>
+    <div class="custom">
+      <div class="ico"><svg class="i"><use href="#pen"/></svg></div>
+      <div><h3 data-en="A design made just for you">تصميم خاص بك</h3><p data-en="Our design team creates custom invitations to your taste.">لدينا فريق محترف للعمل على إنشاء دعوات مخصصة لك بذوقك.</p></div>
+      <a class="btn sec" href="#download" data-wa="design" data-en="Request a design">اطلب تصميمك</a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="gifts">
+  <div class="wrap gw">
+    <div class="pic"><img decoding="async" width="960" height="1200" src="img/hero-saudi-wedding-gifts.jpg" alt="توزيعات وهدايا مناسبة مغلفة بألوان الدعوة" loading="lazy"></div>
+    <div>
+      <h2 data-en="Every detail, one style">كل التفاصيل، بطابع واحد</h2>
+      <p class="lead" data-en="Order giveaways and gifts in the same design as your invitation, delivered ready for the day.">اطلب توزيعات وهدايا مناسبتك بنفس تصميم دعوتك، تصلك جاهزة ليوم الحفل.</p>
+      <div class="gl">
+        <div><img decoding="async" width="479" height="320" src="img/g-box.jpg" alt="" loading="lazy"><b data-en="Message box">صندوق الرسائل</b></div>
+        <div><img decoding="async" width="700" height="700" src="img/j-bouquet.jpg" alt="" loading="lazy"><b data-en="Bridal bouquet">مسكة العروس</b></div>
+        <div><img decoding="async" width="479" height="320" src="img/g-sweets.jpg" alt="" loading="lazy"><b data-en="Night pearl">لؤلؤة الليل</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="pricing band" id="pricing">
+  <div class="wrap center">
+    <h2 data-en="Simple packages">باقات واضحة</h2>
+    <p class="lead" data-en="Pay once per occasion. Packages with sending are priced by the number of guests.">ادفع مرة واحدة لكل مناسبة. باقات الإرسال تُسعّر حسب عدد الضيوف.</p>
+    <div class="tiers">
+      <span><svg class="i"><use href="#users"/></svg><span data-en="Number of guests">عدد الضيوف</span></span>
+      <div class="seg" id="seg" role="group" aria-label="عدد الضيوف"></div>
+    </div>
+    <div class="packs" id="packs"></div>
+    <div class="pay"><span data-en="Pay securely with">ادفع بأمان عبر</span><img decoding="async" src="img/pay-apple.svg" alt="Apple Pay"><img decoding="async" src="img/pay-visa.svg" alt="Visa"><img decoding="async" src="img/pay-mastercard.svg" alt="Mastercard"><span data-en="· Prices in Saudi riyals">· الأسعار بالريال السعودي</span></div>
+  </div>
+</section>
+
+<section class="band" id="corporate">
+  <div class="wrap cg">
+    <div>
+      <span class="pill"><b data-en="Business">للشركات</b><span data-en="Reply within one business day">رد خلال يوم عمل</span></span>
+      <h2 style="margin-top:20px" data-en="Corporate events, fully coordinated">فعاليات شركتك، بتنسيق كامل</h2>
+      <p class="lead" data-en="Send your request and we’ll get back to you within one business day with the right offer.">أرسلوا طلبكم ونتواصل معكم خلال يوم عمل بالعرض المناسب.</p>
+      <div class="offer">
+        <div><div class="ico"><svg class="i"><use href="#mail"/></svg></div><b data-en="Corporate invitations">دعوات الشركات</b><p data-en="In your brand identity, with QR entry and an attendance report.">بهوية شركتكم، دخول بـ QR وتقرير حضور.</p></div>
+        <div><div class="ico"><svg class="i"><use href="#spark"/></svg></div><b data-en="Full coordination">تنسيق كامل</b><p data-en="Venue, hospitality, photography and gifts.">المكان والضيافة والتصوير والهدايا.</p></div>
+      </div>
+      <ol class="cs">
+        <li><i>1</i><span data-en="You send the request">ترسلون الطلب</span></li>
+        <li><i>2</i><span data-en="We contact you">نتواصل معكم</span></li>
+        <li><i>3</i><span data-en="A tailored offer">عرض مخصص</span></li>
+      </ol>
+      <a class="btn pri" href="#download" data-wa="corp" data-en="Request a corporate offer">اطلب عرض الشركات</a>
+    </div>
+    <div class="pic">
+      <img decoding="async" width="960" height="1200" src="img/hero-saudi-corporate-events.jpg" alt="فعالية شركة بتنسيق جاهة" loading="lazy">
+      <div class="badge"><span class="ico"><svg class="i"><use href="#scan"/></svg></span><span data-en="QR entry and a live attendance report">دخول بالـ QR وتقرير حضور مباشر</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="dl band" id="download" style="padding-top:0">
+  <div class="wrap box">
+    <img decoding="async" width="148" height="147" class="mk" src="img/logo-mark.png" alt="">
+    <h2 data-en="Your next occasion starts with Jahah">مناسبتك القادمة تبدأ من جاهة</h2>
+    <p class="lead" style="margin-inline:auto" data-en="Download the app, pick a design and send your first invitation today.">حمّل التطبيق، اختر تصميمك، وأرسل دعوتك الأولى اليوم.</p>
+    <div class="ctas">
+      <a class="store" href="#download" data-store="ios"><svg><use href="#apple"/></svg><span><small data-en="Download on the">حمّله من</small><b>App Store</b></span></a>
+      <a class="store lt" href="#download" data-store="android"><svg><use href="#gplay"/></svg><span><small data-en="Get it on">احصل عليه من</small><b>Google Play</b></span></a>
+    </div>
+    <p class="note" data-soon data-en="Available soon on iPhone and Android.">قريبًا على iPhone و Android.</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img decoding="async" width="300" height="147" src="img/logo.png" alt="جاهة JAHAH">
+    <nav>
+      <a href="#features" data-en="Features">المميزات</a>
+      <a href="#pricing" data-en="Pricing">الباقات</a>
+      <a href="#corporate" data-en="Corporate">الشركات</a>
+      <a href="#top" data-legal="terms" hidden data-en="Terms">الشروط والأحكام</a>
+      <a href="#top" data-legal="privacy" hidden data-en="Privacy">سياسة الخصوصية</a>
+    </nav>
+    <span>© 2026 <span data-en="Jahah. All rights reserved.">جاهة. جميع الحقوق محفوظة.</span></span>
+  </div>
+</footer>
+
+<script>
+/* Launch settings. Every one is optional and the page degrades on its own
+   when one is left empty, so the site can go up before the apps and the legal
+   pages exist. Edit the values right here.
+
+     whatsapp            digits only, international (9665XXXXXXXX). Empty =
+                         the buttons scroll to the download section instead.
+     appStore/playStore  store URLs. Empty = the badges read "coming soon".
+     terms/privacy       legal page URLs. Empty = those links stay hidden. */
+window.JAHAH_CONFIG = {
+  whatsapp: '',
+  appStore: '',
+  playStore: '',
+  terms: '',
+  privacy: ''
+};
+
+/* Where landing.js looks for the design images. Relative to this file, so the
+   site works at a domain root, in a sub-folder, or opened straight off disk. */
+window.JAHAH_ASSETS = 'img/';
+</script>
+<script src="landing.js"></script>
+</body>
+</html>
