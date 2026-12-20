@@ -27,40 +27,15 @@ const COLL=[
   ['d-palace','استوديو نخلة','Nakhla Studio','عمارة طينية ونخيل','Mud-brick architecture and palms',11],
   ['d-veil','حرير وذهب','Silk & Gold','أقمشة فاخرة وتفاصيل ذهبية','Rich fabrics and gold detail',8],
 ];
-const TIERS=[50,100,200,300,500];
-const PRICE={basic:{50:250,100:350,200:600,300:750,500:950},pro:{50:450,100:600,200:850,300:1000,500:1200}};
-const F={
-  page:['صفحة مناسبة قابلة للمشاركة برابط','Shareable event page'],
-  named:n=>[n+' دعوة باسم كل مدعو وروابط خاصة',n+' named invitations with private links'],
-  hosts:['داعيان لكل مناسبة','Two hosts per occasion'],
-  qr:['متابعة تأكيد الحضور وتسجيله بالـ QR','RSVP tracking and QR check-in'],
-  wa:['إرسال آلي عبر WhatsApp الرسمي الموثق','Automatic sending via verified WhatsApp'],
-  sms:['رسائل نصية (SMS) تذكيرية','SMS reminders'],
-};
-const PACKS=[
-  {n:['تصميم الكرت','Card design'],s:['تصميم وتنزيل دون إرسال','Design and download, no sending'],p:()=>200,
-   f:()=>[['تنزيل الدعوة بجودة عالية','High-quality download'],F.page,['إمكانية تحميل الفيديوهات','Video download']]},
-  {n:['الكرت مع الظرف','Card with envelope'],s:['رابط واحد ترسله لضيوفك بنفسك','One link you share yourself'],p:()=>300,
-   f:()=>[['ظرف رقمي يُفتح بالختم','Digital envelope opened by a seal'],F.page,['رابط واحد ترسله لضيوفك بنفسك','One link to send yourself'],['تنزيل الكرت بجودة عالية','High-quality download']]},
-  {n:['باقة أساسية','Basic'],s:['إرسال ومتابعة الحضور','Sending and RSVP tracking'],p:g=>PRICE.basic[g],
-   f:g=>[F.named(g),F.page,F.hosts,F.qr,F.wa,F.sms]},
-  {hot:1,n:['باقة مميزة','Premium'],s:['كل ما في الأساسية، مع استقبال مخصص','Everything in Basic, plus a receptionist'],p:g=>PRICE.pro[g],
-   f:g=>[F.named(g),F.page,F.hosts,F.qr,['موظف استقبال مخصص','Dedicated receptionist'],['تسجيل صوتي يُرسل مع الدعوة','Voice message with the invitation'],['ألبوم صور للمناسبة بمساحة 10GB','10 GB event photo album'],F.wa,F.sms]},
-];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
-let lang='ar',guests=200;
-try{lang=localStorage.getItem('jahah-lang')||'ar';guests=+localStorage.getItem('jahah-guests')||200}catch(e){}
-if(!TIERS.includes(guests))guests=200;
-const L=a=>a[lang==='en'?1:0];
-const ck='<svg class="i"><use href="#ck"/></svg>';
+let lang='ar';
+try{lang=localStorage.getItem('jahah-lang')||'ar'}catch(e){}
 
 function render(){
   const en=lang==='en';
   document.getElementById('rail').innerHTML=OCC.map(o=>`<a class="oc" href="#designs"><span class="ph"><img decoding="async" src="${A}${o[0]}.jpg" alt="" loading="lazy"></span><b>${esc(en?o[2]:o[1])}</b><span>${esc(en?o[4]:o[3])}</span></a>`).join('');
   document.getElementById('steps').innerHTML=STEPS.map((s,i)=>`<div class="step"><span class="no">${i+1}</span><h3>${esc(en?s[1]:s[0])}</h3><p>${esc(en?s[3]:s[2])}</p></div>`).join('');
   document.getElementById('coll').innerHTML=COLL.map(c=>`<div><span class="cv"><img decoding="async" src="${A}${c[0]}.jpg" alt="" loading="lazy"><span class="cnt">${c[5]} ${en?'designs':'تصميم'}</span></span><b>${esc(en?c[2]:c[1])}</b><span class="s">${esc(en?c[4]:c[3])}</span></div>`).join('');
-  document.getElementById('seg').innerHTML=TIERS.map(t=>`<button type="button" id="g${t}" data-g="${t}" aria-pressed="${t===guests}">${t}</button>`).join('');
-  document.getElementById('packs').innerHTML=PACKS.map(p=>`<div class="pk${p.hot?' hot':''}">${p.hot?`<span class="tag">${en?'Most complete':'الأشمل'}</span>`:''}<h3>${esc(L(p.n))}</h3><p class="sub">${esc(L(p.s))}</p><div class="pr">${p.p(guests).toLocaleString(en?'en':'ar-SA-u-nu-latn')} <small>${en?'SAR':'ر.س'}</small></div><ul>${p.f(guests).map(x=>`<li>${ck}<span>${esc(L(x))}</span></li>`).join('')}</ul></div>`).join('');
 }
 
 const CFG=window.JAHAH_CONFIG||{};
@@ -100,7 +75,6 @@ const menu=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o)
 mb.addEventListener('click',()=>menu(!nav.classList.contains('open')));
 document.getElementById('links').addEventListener('click',e=>{if(e.target.closest('a'))menu(false)});
 addEventListener('keydown',e=>{if(e.key==='Escape')menu(false)});
-document.getElementById('seg').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;guests=+b.dataset.g;try{localStorage.setItem('jahah-guests',guests)}catch(x){}render();document.getElementById('g'+guests).focus()});
 const rail=document.getElementById('rail');
 const step=d=>{const w=rail.querySelector('.oc')?.offsetWidth||180;const dir=document.documentElement.dir==='rtl'?-1:1;rail.scrollBy({left:d*dir*(w+16)*2,behavior:'smooth'})};
 document.getElementById('next').addEventListener('click',()=>step(1));
